@@ -15,8 +15,13 @@ window.TUNA_TRANSLATIONS = {
     // Fotos y eventos
     heroHighlightCaption: "Inauguración de Tuna Rosa",
     fotosTitle: "Tuna Rosa en la calle",
+    blogVerTodas: "Ver todas las actividades",
+    blogPageTitle: "Actividades de Tuna Rosa",
+    blogPageIntro: "Todo lo que hemos ido haciendo, de lo más reciente a lo más antiguo.",
+    blogMetaTitle: "Actividades | Tuna Rosa LGTBIQA+",
+    blogMetaDescription: "Todas las actividades de Tuna Rosa LGTBIQA+: orgullos, pasabares, presentaciones y actuaciones, con fotos y crónicas.",
     fotosIntro:
-      "Dos paradas clave de nuestro camino: primer pasacalles y Orgullo de Santa Pola.",
+      "Lo último que hemos hecho por ahí, cantando y haciendo ruido.",
     pasabaresTitle: "Primer Pasabares de Tuna Rosa por Alicante",
     pasabaresP1:
       "El 16 de mayo de 2026 celebramos nuestro primer pasabares por las calles de Alicante, una cita muy especial que supuso un nuevo paso en la historia de Tuna Rosa. Entre canciones, risas y el cariño de quienes nos encontramos por el camino, recorrimos distintos establecimientos llevando la esencia de la tuna a vecinos y visitantes.",
@@ -388,8 +393,13 @@ window.TUNA_TRANSLATIONS = {
 
     heroHighlightCaption: "Tuna Rosa launch",
     fotosTitle: "Tuna Rosa in the streets",
+    blogVerTodas: "See all activities",
+    blogPageTitle: "Tuna Rosa activities",
+    blogPageIntro: "Everything we have been up to, from the most recent to the oldest.",
+    blogMetaTitle: "Activities | Tuna Rosa LGTBIQA+",
+    blogMetaDescription: "All Tuna Rosa LGTBIQA+ activities: Prides, bar crawls, presentations and performances, with photos and stories.",
     fotosIntro:
-      "Two key milestones in our path: our first pub crawl and Santa Pola Pride.",
+      "The latest things we've been up to out there, singing and making noise.",
     pasabaresTitle: "Tuna Rosa's first pub crawl in Alicante",
     pasabaresP1:
       "On May 16, 2026, we celebrated our first pub crawl through the streets of Alicante, a very special date that marked a new step in Tuna Rosa's journey. Between songs, laughter and the warmth of the people we met, we visited different venues sharing the spirit of tuna music with locals and visitors.",
@@ -777,8 +787,13 @@ window.TUNA_TRANSLATIONS = {
 
     heroHighlightCaption: "Inauguració de Tuna Rosa",
     fotosTitle: "Tuna Rosa al carrer",
+    blogVerTodas: "Veure totes les activitats",
+    blogPageTitle: "Activitats de Tuna Rosa",
+    blogPageIntro: "Tot el que hem anat fent, del més recent al més antic.",
+    blogMetaTitle: "Activitats | Tuna Rosa LGTBIQA+",
+    blogMetaDescription: "Totes les activitats de Tuna Rosa LGTBIQA+: orgulls, passabars, presentacions i actuacions, amb fotos i cròniques.",
     fotosIntro:
-      "Dues parades clau del nostre camí: primer passabars i Orgull de Santa Pola.",
+      "El darrer que hem fet per ahí, cantant i fent soroll.",
     pasabaresTitle: "Primer passabars de Tuna Rosa per Alacant",
     pasabaresP1:
       "El 16 de maig de 2026 vam celebrar el nostre primer passabars pels carrers d'Alacant, una cita molt especial que va suposar un nou pas en la història de Tuna Rosa. Entre cançons, rialles i l'afecte de la gent que ens vam trobar, vam recórrer diferents establiments portant l'essència de la tuna a veïns i visitants.",
@@ -1165,8 +1180,13 @@ window.TUNA_TRANSLATIONS = {
 
     heroHighlightCaption: "Tuna Rosaren inaugurazioa",
     fotosTitle: "Tuna Rosa kalean",
+    blogVerTodas: "Jarduera guztiak ikusi",
+    blogPageTitle: "Tuna Rosaren jarduerak",
+    blogPageIntro: "Egin dugun guztia, berrienetik zaharrenera.",
+    blogMetaTitle: "Jarduerak | Tuna Rosa LGTBIQA+",
+    blogMetaDescription: "Tuna Rosa LGTBIQA+ taldearen jarduera guztiak: harroak, tabernaz tabernako ibilaldiak, aurkezpenak eta emanaldiak, argazki eta kronikekin.",
     fotosIntro:
-      "Gure bideko bi une garrantzitsu: lehen pasabarrak eta Santa Polako Harrotasuna.",
+      "Azkenaldian egin duguna, kantuan eta zaratan.",
     pasabaresTitle: "Tuna Rosaren lehen pasabarrak Alacanten",
     pasabaresP1:
       "2026ko maiatzaren 16an gure lehen pasabarrak ospatu genituen Alacanteko kaleetan. Egun berezia izan zen Tuna Rosaren historian urrats berri bat markatuz. Kantu, barre eta bidean aurkitutako jendearen maitasunarekin, hainbat taberna eta lokal zeharkatu genituen tunaren espiritua auzokide eta bisitariei hurbilduz.",
@@ -1557,8 +1577,13 @@ window.TUNA_TRANSLATIONS = {
 
     heroHighlightCaption: "Inauguracao da Tuna Rosa",
     fotosTitle: "Tuna Rosa na rua",
+    blogVerTodas: "Ver todas as atividades",
+    blogPageTitle: "Atividades da Tuna Rosa",
+    blogPageIntro: "Tudo o que temos feito, do mais recente ao mais antigo.",
+    blogMetaTitle: "Atividades | Tuna Rosa LGTBIQA+",
+    blogMetaDescription: "Todas as atividades da Tuna Rosa LGTBIQA+: orgulhos, roteiros por bares, apresentações e atuações, com fotos e crónicas.",
     fotosIntro:
-      "Duas paragens-chave do nosso caminho: primeiro pasabares e Orgulho de Santa Pola.",
+      "O mais recente que temos feito por aí, a cantar e a fazer barulho.",
     pasabaresTitle: "Primeiro pasabares da Tuna Rosa por Alicante",
     pasabaresP1:
       "No dia 16 de maio de 2026 celebramos o nosso primeiro pasabares pelas ruas de Alicante, um encontro muito especial que marcou um novo passo na historia da Tuna Rosa. Entre cancoes, risos e o carinho das pessoas que encontramos, percorremos varios estabelecimentos levando a essencia da tuna a moradores e visitantes.",
@@ -1946,8 +1971,13 @@ window.TUNA_TRANSLATIONS = {
 
     heroHighlightCaption: "Inauguration de Tuna Rosa",
     fotosTitle: "Tuna Rosa dans la rue",
+    blogVerTodas: "Voir toutes les activités",
+    blogPageTitle: "Activités de Tuna Rosa",
+    blogPageIntro: "Tout ce que nous avons fait, du plus récent au plus ancien.",
+    blogMetaTitle: "Activités | Tuna Rosa LGTBIQA+",
+    blogMetaDescription: "Toutes les activités de Tuna Rosa LGTBIQA+ : Prides, tournées des bars, présentations et concerts, avec photos et récits.",
     fotosIntro:
-      "Deux etapes cle de notre parcours : premier pasabares et Pride de Santa Pola.",
+      "Nos dernières sorties, à chanter et à faire du bruit.",
     pasabaresTitle: "Premier pasabares de Tuna Rosa a Alicante",
     pasabaresP1:
       "Le 16 mai 2026, nous avons celebre notre premier pasabares dans les rues d'Alicante, une date tres speciale qui a marque une nouvelle etape dans l'histoire de Tuna Rosa. Entre chansons, rires et l'affection des personnes rencontrees, nous avons parcouru differents etablissements en partageant l'essence de la tuna avec habitants et visiteurs.",
@@ -2335,8 +2365,13 @@ window.TUNA_TRANSLATIONS = {
 
     heroHighlightCaption: "Inauguración de Tuna Rosa",
     fotosTitle: "Tuna Rosa na rúa",
+    blogVerTodas: "Ver todas as actividades",
+    blogPageTitle: "Actividades da Tuna Rosa",
+    blogPageIntro: "Todo o que fomos facendo, do máis recente ao máis antigo.",
+    blogMetaTitle: "Actividades | Tuna Rosa LGTBIQA+",
+    blogMetaDescription: "Todas as actividades da Tuna Rosa LGTBIQA+: orgullos, roteiros polos bares, presentacións e actuacións, con fotos e crónicas.",
     fotosIntro:
-      "Dúas paradas clave no noso camiño: primeiro pasabares e Orgullo de Santa Pola.",
+      "O último que fixemos por aí, cantando e facendo ruído.",
     pasabaresTitle: "Primeiro Pasabares de Tuna Rosa por Alacante",
     pasabaresP1:
       "O 16 de maio de 2026 celebramos o noso primeiro pasabares polas rúas de Alacante, unha cita moi especial que supuxo un novo paso na historia de Tuna Rosa. Entre cancións, risas e o cariño de quen atopamos no camiño, percorremos distintos locais levando a esencia da tuna a veciñanza e visitantes.",
